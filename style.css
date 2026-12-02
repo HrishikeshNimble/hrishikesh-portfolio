@@ -1,6 +1,10 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
+/* ========================================
+   GLOBAL STYLES
+======================================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -27,6 +31,7 @@ html {
 body {
     background: var(--bg-color);
     color: var(--text-color);
+    overflow-x: hidden;
 }
 
 section {
@@ -34,7 +39,9 @@ section {
     padding: 10rem 9% 2rem;
 }
 
-/* Navbar */
+/* ========================================
+   NAVBAR
+======================================== */
 
 header {
     position: fixed;
@@ -42,7 +49,7 @@ header {
     left: 0;
     width: 100%;
     padding: 2rem 9%;
-    background: #F5F0E6;
+    background: var(--bg-color);
     border-bottom: 1px solid #D8CBB5;
     display: flex;
     justify-content: space-between;
@@ -75,7 +82,9 @@ header {
     cursor: pointer;
 }
 
-/* Home */
+/* ========================================
+   HOME SECTION
+======================================== */
 
 .home {
     display: flex;
@@ -113,7 +122,9 @@ header {
     border-radius: 50%;
     border: 3px solid var(--main-color);
     box-shadow: 0 0 2rem var(--main-color);
-}   
+}
+
+/* Social Media */
 
 .social-media a {
     display: inline-flex;
@@ -136,10 +147,12 @@ header {
     box-shadow: 0 0 1rem var(--main-color);
 }
 
+/* Buttons */
+
 .btn {
     display: inline-block;
     padding: 1rem 2.8rem;
-    background: #A47C55;
+    background: var(--main-color);
     border-radius: 4rem;
     box-shadow: 0 0 1rem rgba(164, 124, 85, .25);
     font-size: 1.6rem;
@@ -155,7 +168,9 @@ header {
     box-shadow: none;
 }
 
-/* About */
+/* ========================================
+   ABOUT SECTION
+======================================== */
 
 .about {
     display: flex;
@@ -198,268 +213,9 @@ header {
     margin-bottom: 3rem;
 }
 
-/* Services */
-
-.services h2 {
-    margin-bottom: 5rem;
-}
-
-.services-container {
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
-    flex-wrap: wrap;
-    gap: 2rem;
-}
-
-.services-box {
-    flex: 1 1 30rem;
-    background: var(--second-bg-color);
-    padding: 3rem 2rem;
-    border-radius: 2rem;
-    text-align: center;
-    border: .2rem solid var(--bg-color);
-    transition: .3s;
-}
-
-.services-box:hover {
-    border-color: var(--main-color);
-    transform: scale(1.02);
-}
-
-.services-box i {
-    font-size: 7rem;
-    color: var(--main-color);
-}
-
-.services-box h3 {
-    font-size: 2.6rem;
-    margin: 1rem 0;
-}
-
-.services-box p {
-    font-size: 1.6rem;
-    margin-bottom: 2rem;
-}
-
-
-/* Portfolio */
-
-.portfolio {
-    background: var(--second-bg-color);
-}
-
-.portfolio h2 {
-    margin-bottom: 4rem;
-}
-
-.portfolio-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2.5rem;
-}
-
-.portfolio-box {
-    position: relative;
-    height: 25rem;
-    background: #D8CBB5;
-    border: 2px solid #A47C55;
-    border-radius: 2rem;
-    overflow: hidden;
-    transition: .3s ease;
-}
-
-.portfolio-box:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 0 1.5rem rgba(164, 124, 85, .25);
-}
-
-.portfolio-layer {
-    position: absolute;
-    inset: 0;
-    background: rgba(164, 124, 85, .92);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    transform: translateY(100%);
-    transition: .4s ease;
-}
-
-.portfolio-box:hover .portfolio-layer {
-    transform: translateY(0);
-}
-
-.portfolio-layer h4 {
-    font-size: 2.5rem;
-    color: #FFFFFF;
-}
-
-
-/* Contact Email */
-
-.contact-info {
-    text-align: center;
-    background: var(--second-bg-color);
-    max-width: 50rem;
-    margin: 0 auto;
-    padding: 4rem 2rem;
-    border-radius: 2rem;
-    border: 2px solid #A47C55;
-    transition: .3s ease;
-}
-
-.contact-info:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 0 1.5rem rgba(164, 124, 85, .2);
-}
-
-.contact-info i {
-    font-size: 5rem;
-    color: var(--main-color);
-    margin-bottom: 2rem;
-}
-
-.contact-info h3 {
-    font-size: 2.5rem;
-    margin-bottom: 1.5rem;
-}
-
-.contact-info a {
-    font-size: 1.8rem;
-    color: var(--main-color);
-    word-break: break-word;
-}
-
-.contact-info a:hover {
-    text-decoration: underline;
-}
-
-
-/* Footer */
-
-.footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    padding: 2rem 9%;
-    background: var(--second-bg-color);
-}
-
-.footer p {
-    font-size: 1.5rem;
-}
-
-.footer a {
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    padding: .8rem;
-    background: var(--main-color);
-    border-radius: .8rem;
-    font-size: 2rem;
-    color: var(--second-bg-color);
-}
-
-/* Responsive */
-
-@media (max-width: 991px) {
-    html {
-        font-size: 55%;
-    }
-
-    header {
-        padding: 2rem 3%;
-    }
-
-    section {
-        padding: 10rem 3% 2rem;
-    }
-
-    .footer {
-        padding: 2rem 3%;
-    }
-}
-
-@media (max-width: 768px) {
-    #menu-icon {
-        display: block;
-    }
-
-    .navbar {
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        padding: 1rem 3%;
-        background: var(--bg-color);
-        display: none;
-    }
-
-    .navbar.active {
-        display: block;
-    }
-
-    .navbar a {
-        display: block;
-        margin: 3rem 0;
-        font-size: 2rem;
-    }
-
-    .home {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .home-content h3 {
-        font-size: 2.6rem;
-    }
-
-    .home-content h1 {
-        font-size: 5rem;
-    }
-
-    .home-img img {
-        display: none;
-    }
-
-    .about {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .about-img img {
-        width: 70vw;
-        border: 3px solid #A47C55;
-        border-radius: 2rem;
-    }
-
-    .about-content h2 {
-        text-align: center;
-    }
-
-    .portfolio-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 600px) {
-   @media (max-width: 768px) {
-    .portfolio-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 600px) {
-    .portfolio-container {
-        grid-template-columns: 1fr;
-    }
-}
-
-}
-
-/* Education Roadmap */
+/* ========================================
+   EDUCATION ROADMAP
+======================================== */
 
 .education {
     background: var(--second-bg-color);
@@ -482,7 +238,7 @@ header {
     top: 0;
     width: 3px;
     height: 100%;
-    background: #A47C55;
+    background: var(--main-color);
     transform: translateX(-50%);
 }
 
@@ -505,8 +261,8 @@ header {
 .education-content {
     position: relative;
     padding: 2rem;
-    background: #F5F0E6;
-    border: 2px solid #A47C55;
+    background: var(--bg-color);
+    border: 2px solid var(--main-color);
     border-radius: 1.5rem;
     transition: .3s;
 }
@@ -522,7 +278,7 @@ header {
     top: 2rem;
     width: 2rem;
     height: 2rem;
-    background: #A47C55;
+    background: var(--main-color);
     border-radius: 50%;
 }
 
@@ -536,7 +292,7 @@ header {
 
 .education-content .year {
     font-size: 1.5rem;
-    color: #A47C55;
+    color: var(--main-color);
     margin-bottom: 1rem;
 }
 
@@ -550,33 +306,9 @@ header {
     line-height: 1.6;
 }
 
-/* Mobile Education Roadmap */
-
-@media (max-width: 600px) {
-
-    .education-container::before {
-        left: 1rem;
-    }
-
-    .education-box,
-    .education-box:nth-child(even),
-    .education-box:nth-child(odd) {
-        width: 100%;
-        left: 0;
-        padding-left: 4rem;
-        padding-right: 0;
-        text-align: left;
-    }
-
-    .education-box:nth-child(odd) .education-content::after,
-    .education-box:nth-child(even) .education-content::after {
-        left: -3.9rem;
-        right: auto;
-    }
-}
-
-
-/* Skills Section */
+/* ========================================
+   SKILLS SECTION
+======================================== */
 
 .skills {
     background: var(--bg-color);
@@ -622,15 +354,16 @@ header {
 
 .skill-tags span {
     font-size: 1.4rem;
-    background: #F5F0E6;
+    background: var(--bg-color);
     color: #876342;
-    border: 1px solid #A47C55;
+    border: 1px solid var(--main-color);
     padding: .8rem 1.5rem;
     border-radius: 2rem;
 }
 
-
-/* Certifications Section */
+/* ========================================
+   CERTIFICATIONS SECTION
+======================================== */
 
 .certifications {
     background: var(--bg-color);
@@ -650,7 +383,7 @@ header {
     position: relative;
     height: 25rem;
     background: #D8CBB5;
-    border: 2px solid #A47C55;
+    border: 2px solid var(--main-color);
     border-radius: 2rem;
     overflow: hidden;
     transition: .3s ease;
@@ -681,16 +414,453 @@ header {
     color: #FFFFFF;
 }
 
-/* Responsive Certifications */
+/* ========================================
+   PORTFOLIO / PROJECTS SECTION
+======================================== */
 
-@media (max-width: 768px) {
+.portfolio {
+    background: var(--second-bg-color);
+}
+
+.portfolio h2 {
+    margin-bottom: 4rem;
+}
+
+.portfolio-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+}
+
+.portfolio-box {
+    position: relative;
+    height: 25rem;
+    background: #D8CBB5;
+    border: 2px solid var(--main-color);
+    border-radius: 2rem;
+    overflow: hidden;
+    transition: .3s ease;
+}
+
+.portfolio-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 1.5rem rgba(164, 124, 85, .25);
+}
+
+.portfolio-layer {
+    position: absolute;
+    inset: 0;
+    background: rgba(164, 124, 85, .92);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transform: translateY(100%);
+    transition: .4s ease;
+}
+
+.portfolio-box:hover .portfolio-layer {
+    transform: translateY(0);
+}
+
+.portfolio-layer h4 {
+    font-size: 2.5rem;
+    color: #FFFFFF;
+}
+
+/* ========================================
+   CONTACT SECTION
+======================================== */
+
+.contact-info {
+    text-align: center;
+    background: var(--second-bg-color);
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    border-radius: 2rem;
+    border: 2px solid var(--main-color);
+    transition: .3s ease;
+}
+
+.contact-info:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 1.5rem rgba(164, 124, 85, .2);
+}
+
+.contact-info i {
+    font-size: 5rem;
+    color: var(--main-color);
+    margin-bottom: 2rem;
+}
+
+.contact-info h3 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.contact-info a {
+    font-size: 1.8rem;
+    color: var(--main-color);
+    word-break: break-word;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 2rem 9%;
+    background: var(--second-bg-color);
+}
+
+.footer p {
+    font-size: 1.5rem;
+}
+
+.footer a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: .8rem;
+    background: var(--main-color);
+    border-radius: .8rem;
+    font-size: 2rem;
+    color: var(--second-bg-color);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+/* Tablets and smaller laptops */
+@media screen and (max-width: 991px) {
+
+    html {
+        font-size: 55%;
+    }
+
+    header {
+        padding: 2rem 3%;
+    }
+
+    section {
+        padding: 10rem 3% 2rem;
+    }
+
+    .footer {
+        padding: 2rem 3%;
+    }
+
+}
+
+/* Tablets and mobile devices */
+@media screen and (max-width: 768px) {
+
+    /* Navbar */
+    #menu-icon {
+        display: block;
+    }
+
+    .navbar {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 1rem 3%;
+        background: var(--bg-color);
+        display: none;
+    }
+
+    .navbar.active {
+        display: block;
+    }
+
+    .navbar a {
+        display: block;
+        margin: 3rem 0;
+        font-size: 2rem;
+    }
+
+    /* Home */
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home-content h3 {
+        font-size: 2.6rem;
+    }
+
+    .home-content h1 {
+        font-size: 5rem;
+    }
+
+    .home-img,
+    .home-img img {
+        display: none !important;
+    }
+
+    /* About */
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-img img {
+        width: 70vw;
+        max-width: 400px;
+        border: 3px solid var(--main-color);
+        border-radius: 2rem;
+    }
+
+    .about-content h2 {
+        text-align: center;
+    }
+
+    /* Projects */
+    .portfolio-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Skills */
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Certifications */
     .certifications-container {
         grid-template-columns: repeat(2, 1fr);
     }
+
 }
 
-@media (max-width: 600px) {
+/* Small mobile devices */
+@media screen and (max-width: 600px) {
+
+    /* Home */
+    .home-content h1 {
+        font-size: 4rem;
+    }
+
+    .home-content h3 {
+        font-size: 2.2rem;
+    }
+
+    /* Projects */
+    .portfolio-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Skills */
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Certifications */
     .certifications-container {
         grid-template-columns: 1fr;
     }
+
+    /* Education Roadmap */
+    .education-container::before {
+        left: 1rem;
+    }
+
+    .education-box,
+    .education-box:nth-child(even),
+    .education-box:nth-child(odd) {
+        width: 100%;
+        left: 0;
+        padding-left: 4rem;
+        padding-right: 0;
+        text-align: left;
+    }
+
+    .education-box:nth-child(odd) .education-content::after,
+    .education-box:nth-child(even) .education-content::after {
+        left: -3.9rem;
+        right: auto;
+    }
+
+    /* Contact */
+    .contact-info {
+        width: 100%;
+        padding: 3rem 1.5rem;
+    }
+
+    .contact-info a {
+        font-size: 1.5rem;
+    }
+
+    /* Footer */
+    .footer {
+        justify-content: center;
+        text-align: center;
+        gap: 2rem;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE VIEWPORT FIX
+======================================== */
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Tablet and mobile */
+@media screen and (max-width: 768px) {
+
+    section {
+        width: 100%;
+        padding: 10rem 5% 4rem;
+    }
+
+    header {
+        width: 100%;
+        padding: 1.5rem 5%;
+    }
+
+    .logo {
+        font-size: 2.2rem;
+    }
+
+    #menu-icon {
+        display: block;
+        font-size: 3rem;
+        padding: 0.5rem;
+    }
+
+    .navbar {
+        width: 100%;
+        left: 0;
+    }
+
+    .home {
+        width: 100%;
+        min-height: 100vh;
+        padding-top: 12rem;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .home-content {
+        width: 100%;
+    }
+
+    .home-content h1 {
+        font-size: clamp(3.2rem, 8vw, 5rem);
+        overflow-wrap: break-word;
+    }
+
+    .home-content h3 {
+        font-size: 2.2rem;
+    }
+
+    .home-content p {
+        font-size: 1.5rem;
+    }
+
+    .home-img {
+        display: none !important;
+    }
+
+    .about {
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-img img {
+        width: 70vw;
+        max-width: 300px;
+    }
+
+    .about-content {
+        width: 100%;
+    }
+
+    .heading {
+        font-size: 3.5rem;
+    }
+
+    .education-container,
+    .skills-container,
+    .certifications-container,
+    .portfolio-container {
+        max-width: 100%;
+    }
+}
+
+/* Small mobile screens */
+@media screen and (max-width: 600px) {
+
+    html {
+        font-size: 55%;
+    }
+
+    section {
+        padding: 9rem 5% 3rem;
+    }
+
+    .home-content h1 {
+        font-size: 3.6rem;
+    }
+
+    .home-content h3 {
+        font-size: 2rem;
+    }
+
+    .home-content p {
+        font-size: 1.5rem;
+    }
+
+    .heading {
+        font-size: 3.2rem;
+    }
+
+    .portfolio-container,
+    .skills-container,
+    .certifications-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info {
+        width: 100%;
+        padding: 3rem 1.5rem;
+    }
+
+    .contact-info a {
+        font-size: 1.5rem;
+    }
+
+    .footer {
+        padding: 2rem 5%;
+        gap: 1.5rem;
+    }
+
 }
