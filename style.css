@@ -606,7 +606,7 @@ header {
 
     .home-img,
     .home-img img {
-        width: 70vw;
+        width: 80vw;
         max-width: 300px;
     }
 
@@ -787,7 +787,7 @@ img {
     }
 
     .home-img {
-        width: 70vw;
+        width: 80vw;
         max-width: 300px;
     }
 
