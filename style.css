@@ -606,7 +606,8 @@ header {
 
     .home-img,
     .home-img img {
-        display: none !important;
+        width: 70vw;
+        max-width: 300px;
     }
 
     /* About */
@@ -786,7 +787,8 @@ img {
     }
 
     .home-img {
-        display: none !important;
+        width: 70vw;
+        max-width: 300px;
     }
 
     .about {
